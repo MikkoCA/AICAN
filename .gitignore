@@ -1,0 +1,224 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# ============================================
+# SECURITY - Environment Variables & Secrets
+# ============================================
+# All environment variable files
+.env
+.env.*
+!.env.example
+!.env.template
+*.env
+*.env.local
+*.env.development
+*.env.test
+*.env.production
+*.env.staging
+
+# Secrets and credentials
+secrets/
+*.secret
+*.secrets
+*secret*
+*secrets*
+credentials.json
+credentials.yml
+credentials.yaml
+*.credentials
+*.creds
+config.json
+config.local.json
+config.production.json
+config.development.json
+
+# API Keys and tokens
+*api*key*
+*apikey*
+*token*
+*.token
+*.key
+*.keys
+api-keys.json
+tokens.json
+
+# ============================================
+# Dependencies
+# ============================================
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ============================================
+# Expo
+# ============================================
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+*.orig.*
+
+# ============================================
+# Metro
+# ============================================
+.metro-health-check*
+
+# ============================================
+# Build & Compilation
+# ============================================
+build/
+dist/
+out/
+*.tsbuildinfo
+*.build
+*.compiled
+
+# ============================================
+# Debug & Logs
+# ============================================
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+logs/
+*.log.*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ============================================
+# Testing
+# ============================================
+coverage/
+*.lcov
+.nyc_output
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ============================================
+# IDE & Editor Files
+# ============================================
+# VSCode
+.vscode/
+*.code-workspace
+.vscode-test
+
+# IntelliJ / WebStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# OS Files
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# Certificates & Keys
+# ============================================
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+*.mobileprovision
+*.provisionprofile
+
+# ============================================
+# Database Files
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.sql
+*.dump
+
+# ============================================
+# Temporary Files
+# ============================================
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*.cache
+.cache/
+tmp/
+temp/
+.tmp/
+
+# ============================================
+# Package Manager Cache
+# ============================================
+.npm
+.eslintcache
+.stylelintcache
+# Note: package-lock.json, yarn.lock, pnpm-lock.yaml should be committed
+
+# ============================================
+# Misc
+# ============================================
+app-example
+*.orig
+*.rej
+*.patch
+*.diff
